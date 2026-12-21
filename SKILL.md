@@ -348,22 +348,25 @@ from document_templates import TEMPLATE_REGISTRY, generate_complaint, generate_a
 ```
 
 ### Generate 起诉状
+
+以下文书均使用虚构占位资料，仅用于演示。
+
 ```python
 output = r'C:\work\起诉状.docx'
 generate_complaint(output,
-    plaintiff_name='张三',
+    plaintiff_name='示例甲',
     plaintiff_gender='男',
     plaintiff_dob='1985.06.15',
     plaintiff_ethnic='汉族',
-    plaintiff_address='北京市朝阳区XX街XX号',
-    plaintiff_id='110101198506150000',
-    plaintiff_phone='13800000000',
-    defendant_name='XX房地产有限公司',
+    plaintiff_address='示例市测试区虚构路甲号',
+    plaintiff_id='<示例身份证号>',
+    plaintiff_phone='<示例联系电话>',
+    defendant_name='虚构示例乙有限公司',
     defendant_is_company=True,
-    defendant_legal_rep='李四',
-    defendant_address='北京市海淀区XX路XX号',
-    defendant_credit_code='91110000XXXXXXXXXX',
-    court_name='北京市海淀区人民法院',
+    defendant_legal_rep='示例乙',
+    defendant_address='示例市测试区虚构路乙号',
+    defendant_credit_code='<示例信用代码>',
+    court_name='示例市测试区人民法院',
     claims=[
         '判令被告支付拖欠的工程款人民币500,000元及利息',
         '判令被告承担本案全部诉讼费用',
@@ -383,9 +386,9 @@ generate_complaint(output,
 # 答辩状
 generate_answer(output,
     respondent_name='XX公司',
-    case_number='（2024）京0105民初12345号',
-    court_name='北京市朝阳区人民法院',
-    claimant_name='张三',
+    case_number='（2000）示例民初000号',
+    court_name='示例市测试区人民法院',
+    claimant_name='示例甲',
     cause_of_action='买卖合同纠纷',
     response_points=['原告诉讼请求无事实依据', '原告主张的违约金数额过高'],
     facts='...')
