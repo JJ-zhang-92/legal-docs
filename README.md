@@ -73,4 +73,4 @@ All document content stays on your machine. Only structured abstracts reach the 
 
 ## License / 许可证
 
-MIT
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
